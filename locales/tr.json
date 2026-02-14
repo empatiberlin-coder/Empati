@@ -1,0 +1,55 @@
+{
+  "archetypes": {
+    "persona": {
+      "name": "Persona",
+      "shortDescription": "Sosyal masken ve uyumlanan kimliğin.",
+      "longDescription": "Farklı sosyal ortamlara kolay uyum sağlarsın. İlişkilerde dengeyi, iletişim tonunu ve karşı tarafın duygusal sinyallerini iyi yönetirsin."
+    },
+    "shadow": {
+      "name": "Gölge",
+      "shortDescription": "Bastırılmış dürtüler, yoğunluk ve derinlik.",
+      "longDescription": "İç dünyan güçlü ve yoğundur. İlişkilerde yüzeyde kalmayan, gerçek ve dönüştürücü bir bağ ararsın."
+    },
+    "anima_animus": {
+      "name": "Anima/Animus",
+      "shortDescription": "Duygusal ve rasyonel enerjinin iç dengesi.",
+      "longDescription": "Duyarlılık ile yön duygusunu birlikte taşırsın. İlişkilerde empati, karşılıklı anlama ve dengeli bir enerji alışverişi senin için önemlidir."
+    },
+    "self": {
+      "name": "Öz",
+      "shortDescription": "Bütünlük, entegrasyon ve anlam arayışı.",
+      "longDescription": "Kendini bütünleştirme ve anlam üretme motivasyonun yüksektir. İlişkilerde uzun vadeli uyum ve birlikte gelişim odaklısındır."
+    },
+    "lover": {
+      "name": "Aşık",
+      "shortDescription": "Sıcak, şefkatli ve bağ odaklı.",
+      "longDescription": "Yakınlık ve duygusal bağ senin için merkezdedir. İlişkilerde güven, ilgi ve duygusal varlık en güçlü ihtiyaçların olur."
+    },
+    "explorer": {
+      "name": "Kaşif",
+      "shortDescription": "Bağımsız, meraklı ve maceracı.",
+      "longDescription": "Yeniliği ve özgürlüğü seversin. İlişkilerde bireyselliğe alan tanıyan ve birlikte keşfe açık partnerlerle daha iyi ilerlersin."
+    },
+    "hero": {
+      "name": "Kahraman",
+      "shortDescription": "Cesur, hedef odaklı ve harekete dönük.",
+      "longDescription": "Zorluklardan güç alırsın ve sorumluluk üstlenirsin. İlişkilerde sadakat, kararlılık ve ortak hedefler ön plandadır."
+    },
+    "sage": {
+      "name": "Bilge",
+      "shortDescription": "Düşünceli, analitik ve hakikat arayışında.",
+      "longDescription": "İçgörü ve netlik senin için belirleyicidir. İlişkilerde açık iletişim, zihinsel uyum ve sağduyulu kararlar beklersin."
+    },
+    "ruler": {
+      "name": "Hükümdar",
+      "shortDescription": "Düzenli, sorumluluk sahibi ve liderlik odaklı.",
+      "longDescription": "Düzen ve yön oluşturursun. İlişkilerde güven, tutarlılık ve uzun vadeli denge senin için önemlidir."
+    },
+    "magician": {
+      "name": "Büyücü",
+      "shortDescription": "Dönüştürücü, sezgisel ve içgörü odaklı.",
+      "longDescription": "Fikirleri anlamlı değişime dönüştürürsün. İlişkilerde derinlik, gelişim ve dönüştürücü bağlar ararsın."
+    }
+  },
+  "matchTemplate": "{a1} ve {a2} tarzlarınız {score} puanla uyum gösteriyor; merak, duygusal derinlik ve ilişki dengesi birbirini tamamlıyor."
+}

@@ -1,0 +1,24 @@
+{
+  "name": "empati-anonymous-auth",
+  "version": "1.0.0",
+  "description": "Production-ready anonymous authentication service for a dating application",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "check": "node --check src/server.js && node --check src/app.js && node --check src/config.js && node --check src/models/user.model.js && node --check src/models/jung-result.model.js && node --check src/models/subscription.model.js && node --check src/models/voice-room.model.js && node --check src/lib/token.js && node --check src/lib/locale.js && node --check src/lib/ai.js && node --check src/lib/stripe.js && node --check src/lib/redis.js && node --check src/controllers/auth.controller.js && node --check src/controllers/archetype.controller.js && node --check src/controllers/test.controller.js && node --check src/controllers/match.controller.js && node --check src/controllers/payment.controller.js && node --check src/controllers/voice.controller.js && node --check src/routes/auth.routes.js && node --check src/routes/archetype.routes.js && node --check src/routes/test.routes.js && node --check src/routes/match.routes.js && node --check src/routes/payment.routes.js && node --check src/routes/voice.routes.js && node --check src/middleware/auth.middleware.js && node --check src/middleware/role.middleware.js && node --check src/middleware/subscription.middleware.js && node --check src/middleware/rate-limit.middleware.js && node --check src/middleware/abuse.middleware.js && node --check src/services/archetype.service.js && node --check src/services/jung.service.js && node --check src/services/match.service.js && node --check src/services/voice.service.js && node --check src/constants/archetypes.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.6.1",
+    "uuid": "^10.0.0",
+    "stripe": "^16.12.0",
+    "redis": "^4.7.0"
+  }
+}
