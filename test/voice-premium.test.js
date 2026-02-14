@@ -9,6 +9,7 @@ let currentUser = {
   plan: 'premium',
   premiumUntil: new Date(Date.now() + 60_000).toISOString()
 };
+let currentProfile = null;
 
 const jwtMock = {
   sign(payload, secret, options) {
@@ -22,6 +23,18 @@ const userModelMock = {
       select() {
         return {
           lean: async () => currentUser
+        };
+      }
+    };
+  }
+};
+
+const userProfileModelMock = {
+  findOne() {
+    return {
+      select() {
+        return {
+          lean: async () => currentProfile
         };
       }
     };
@@ -50,6 +63,10 @@ Module._load = function mockedLoad(request, parent, isMain) {
 
   if (request.endsWith('/models/user.model') || request === '../models/user.model') {
     return userModelMock;
+  }
+
+  if (request.endsWith('/models/user-profile.model') || request === '../models/user-profile.model') {
+    return userProfileModelMock;
   }
 
   return originalLoad(request, parent, isMain);
@@ -93,6 +110,7 @@ test('requirePremium allows active premium users', async () => {
     plan: 'premium',
     premiumUntil: new Date(Date.now() + 60_000).toISOString()
   };
+  currentProfile = null;
 
   const req = { user: { id: '507f1f77bcf86cd799439011' } };
   const res = createRes();
@@ -111,6 +129,7 @@ test('requirePremium blocks expired premium users', async () => {
     plan: 'premium',
     premiumUntil: new Date(Date.now() - 60_000).toISOString()
   };
+  currentProfile = null;
 
   const req = { user: { id: '507f1f77bcf86cd799439011' } };
   const res = createRes();
@@ -119,4 +138,27 @@ test('requirePremium blocks expired premium users', async () => {
 
   assert.equal(res.statusCode, 402);
   assert.deepEqual(res.body, { message: 'Premium access required' });
+});
+
+
+test('requirePremium allows premium users from profile subscription state', async () => {
+  currentUser = {
+    plan: 'free',
+    premiumUntil: null
+  };
+  currentProfile = {
+    role: 'premium',
+    subscription: { status: 'active' }
+  };
+
+  const req = { user: { id: '507f1f77bcf86cd799439011' } };
+  const res = createRes();
+  let nextCalled = false;
+
+  await requirePremium(req, res, () => {
+    nextCalled = true;
+  });
+
+  assert.equal(nextCalled, true);
+  assert.equal(res.statusCode, 200);
 });

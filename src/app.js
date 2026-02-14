@@ -21,7 +21,7 @@ app.get('/health', (req, res) => {
 });
 
 app.use('/api/auth', authRoutes);
-app.use('/api/test', archetypeRoutes);
+app.use('/api/archetype', archetypeRoutes);
 app.use('/api/test', testRoutes);
 app.use('/api/match', matchRoutes);
 app.use('/api/payment', paymentRoutes);
