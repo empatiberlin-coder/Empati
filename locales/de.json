@@ -1,0 +1,55 @@
+{
+  "archetypes": {
+    "persona": {
+      "name": "Persona",
+      "shortDescription": "Deine soziale Maske und anpassungsfähige Identität.",
+      "longDescription": "Du passt dich sozialen Situationen schnell an. In Beziehungen achtest du auf Harmonie, Tongefühl und zwischenmenschliche Signale."
+    },
+    "shadow": {
+      "name": "Schatten",
+      "shortDescription": "Verborgene Impulse, Intensität und Tiefe.",
+      "longDescription": "Du trägst starke innere Tiefe in dir. In Beziehungen suchst du Authentizität und echte Transformation statt oberflächlicher Dynamik."
+    },
+    "anima_animus": {
+      "name": "Anima/Animus",
+      "shortDescription": "Innere Balance zwischen Gefühl und Verstand.",
+      "longDescription": "Du verbindest Empathie mit Klarheit. In Beziehungen sind emotionale Resonanz, gegenseitiges Verständnis und Ausgewogenheit zentral."
+    },
+    "self": {
+      "name": "Selbst",
+      "shortDescription": "Integration, Ganzheit und Sinnorientierung.",
+      "longDescription": "Du strebst nach innerer Einheit und Bedeutung. In Beziehungen bevorzugst du reife Verbindungen mit langfristiger Entwicklung."
+    },
+    "lover": {
+      "name": "Liebender",
+      "shortDescription": "Warm, liebevoll und bindungsorientiert.",
+      "longDescription": "Du priorisierst Nähe und emotionale Verbundenheit. In Beziehungen sind Vertrauen, Zuneigung und Präsenz besonders wichtig."
+    },
+    "explorer": {
+      "name": "Entdecker",
+      "shortDescription": "Unabhängig, neugierig und abenteuerlustig.",
+      "longDescription": "Du suchst Neues und Freiheit. In Beziehungen harmonierst du mit Partnern, die Individualität respektieren und Entwicklung fördern."
+    },
+    "hero": {
+      "name": "Held",
+      "shortDescription": "Mutig, zielorientiert und handlungsstark.",
+      "longDescription": "Du gehst Herausforderungen aktiv an. In Beziehungen zählen Loyalität, Verlässlichkeit und gemeinsame Ziele für dich besonders stark."
+    },
+    "sage": {
+      "name": "Weiser",
+      "shortDescription": "Reflektiert, analytisch und wahrheitssuchend.",
+      "longDescription": "Du wirst von Einsicht und Klarheit geleitet. In Beziehungen sind ehrliche Kommunikation und intellektuelle Kompatibilität entscheidend."
+    },
+    "ruler": {
+      "name": "Herrscher",
+      "shortDescription": "Strukturiert, verantwortungsvoll und führungsorientiert.",
+      "longDescription": "Du schaffst Ordnung und Richtung. In Beziehungen schätzt du Vertrauen, Verlässlichkeit und langfristige Stabilität."
+    },
+    "magician": {
+      "name": "Magier",
+      "shortDescription": "Transformativ, intuitiv und einsichtsorientiert.",
+      "longDescription": "Du verwandelst Ideen in bedeutsame Entwicklung. In Beziehungen suchst du Tiefe, Wachstum und emotionale Transformation."
+    }
+  },
+  "matchTemplate": "Eure {a1}- und {a2}-Stile erreichen {score} Punkte und ergänzen sich in Neugier, emotionaler Tiefe und Beziehungsbalance."
+}

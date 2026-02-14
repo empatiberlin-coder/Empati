@@ -1,0 +1,55 @@
+{
+  "archetypes": {
+    "persona": {
+      "name": "Persona",
+      "shortDescription": "Your social mask and adaptive identity.",
+      "longDescription": "You naturally adapt to different social situations. In relationships, you value harmony, presentation, and reading emotional cues quickly."
+    },
+    "shadow": {
+      "name": "Shadow",
+      "shortDescription": "Hidden drives, intensity, and depth.",
+      "longDescription": "You carry strong inner intensity and emotional depth. In relationships, you seek authenticity and transformation beyond surface-level connection."
+    },
+    "anima_animus": {
+      "name": "Anima/Animus",
+      "shortDescription": "Inner balance of emotional and rational energies.",
+      "longDescription": "You blend sensitivity with direction. In relationships, you value emotional resonance, mutual understanding, and balanced masculine/feminine dynamics."
+    },
+    "self": {
+      "name": "Self",
+      "shortDescription": "Integration, wholeness, and purpose.",
+      "longDescription": "You are oriented toward personal integration and meaning. In relationships, you prefer mature bonds that support growth and long-term alignment."
+    },
+    "lover": {
+      "name": "Lover",
+      "shortDescription": "Warm, affectionate, and connection-driven.",
+      "longDescription": "You prioritize intimacy and closeness. In relationships, trust, affection, and emotional presence are your strongest foundations."
+    },
+    "explorer": {
+      "name": "Explorer",
+      "shortDescription": "Independent, curious, and adventurous.",
+      "longDescription": "You seek novelty and freedom. In relationships, you thrive with partners who respect individuality and support discovery."
+    },
+    "hero": {
+      "name": "Hero",
+      "shortDescription": "Courageous, driven, and action-oriented.",
+      "longDescription": "You move toward challenge and achievement. In relationships, loyalty, commitment, and shared ambition matter most to you."
+    },
+    "sage": {
+      "name": "Sage",
+      "shortDescription": "Reflective, wise, and truth-seeking.",
+      "longDescription": "You value insight and clarity. In relationships, honest communication, thoughtful decisions, and intellectual compatibility are central."
+    },
+    "ruler": {
+      "name": "Ruler",
+      "shortDescription": "Structured, responsible, and leadership-oriented.",
+      "longDescription": "You create order and direction. In relationships, you value trust, reliability, and long-term stability."
+    },
+    "magician": {
+      "name": "Magician",
+      "shortDescription": "Transformative, intuitive, and insight-driven.",
+      "longDescription": "You turn ideas into meaningful change. In relationships, you seek depth, growth, and emotionally transformative bonds."
+    }
+  },
+  "matchTemplate": "Your {a1} and {a2} styles align with a score of {score}, blending curiosity, emotional depth, and relationship balance."
+}
